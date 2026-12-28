@@ -1,0 +1,34 @@
+:root{--ink:#10294c;--accent:#ffad42;--blue:#1651ab;--line:#ced7df}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.5 system-ui,sans-serif;background:#f6f7f5}
+.wrap{width:min(1120px,90%);margin:auto}
+header{background:var(--ink);color:white}
+.mast,.mast div,.results,.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mast{padding:18px 0;font-size:clamp(17px,2.4vw,24px);font-weight:850;letter-spacing:-.03em}
+.mast a{color:var(--ink);background:var(--accent);padding:10px 16px;border-radius:7px;text-decoration:none;font-size:15px;letter-spacing:0}
+.intro{padding:40px 0 26px}
+.intro p{margin:0;max-width:660px}
+.label,.topline{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,74px);line-height:1.05;letter-spacing:-.06em;margin:8px 0 16px;font-weight:900}
+h1 span{color:#ce5d09}
+.tools{display:grid;grid-template-columns:2fr 1fr auto;align-items:end;gap:12px}
+label{font-weight:700;font-size:14px}
+input,select,button{border:1px solid var(--line);background:white;border-radius:7px;display:block;height:48px;padding:0 14px;color:inherit;font:400 16px system-ui}
+input,select{width:100%;margin-top:5px}
+button{cursor:pointer;font-weight:700}
+#locate{background:var(--ink);color:white;border:0;min-width:185px}
+#locate:hover{background:var(--blue)}
+#note,footer{font-size:14px;color:#4e6073}
+.results{margin-top:28px;border-top:1px solid var(--line)}
+h2{font-size:21px}
+#reset{padding:0;background:none;font-size:14px;color:var(--blue);border:none;text-decoration:underline}
+#parks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:14px}
+article{background:white;border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;align-items:start;min-height:205px}
+.topline{width:100%}
+.topline b{color:var(--ink);letter-spacing:0}
+h3{font-size:21px;letter-spacing:-.035em;line-height:1.2;margin:12px 0}
+article p{font-size:14px;margin:0 0 16px;color:#4e6073}
+article a{font-size:14px;font-weight:bold;margin-top:auto}
+a{color:var(--blue);text-underline-offset:3px}
+footer{margin-top:40px;padding:24px 0;border-top:1px solid var(--line)}
+@media(max-width:660px){.tools{grid-template-columns:1fr}.mast img{width:34px;height:34px}.mast div{gap:5px}.mast a{font-size:13px;padding:9px}.intro{padding-top:30px}.mast{gap:6px}}

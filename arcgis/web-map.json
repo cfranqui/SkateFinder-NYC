@@ -1,0 +1,191 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a2bd7fff49-layer-2",
+      "title": "NYC Skateparks",
+      "url": "https://services1.arcgis.com/CNfeg2bqPqhTN34y/arcgis/rest/services/NYC_Skateparks/FeatureServer/0",
+      "visibility": true,
+      "itemId": "08a28062d8a94981a0d986523d642602",
+      "layerType": "ArcGISFeatureLayer",
+      "attributeTableInfo": {
+        "attributeTableElements": [
+          {
+            "type": "field",
+            "fieldName": "system"
+          },
+          {
+            "type": "field",
+            "fieldName": "gispropnum"
+          },
+          {
+            "type": "field",
+            "fieldName": "name"
+          },
+          {
+            "type": "field",
+            "fieldName": "bmx_permit"
+          },
+          {
+            "type": "field",
+            "fieldName": "inline_ska"
+          },
+          {
+            "type": "field",
+            "fieldName": "scooter_pe"
+          },
+          {
+            "type": "field",
+            "fieldName": "features_1"
+          },
+          {
+            "type": "field",
+            "fieldName": "features_2"
+          },
+          {
+            "type": "field",
+            "fieldName": "features_3"
+          },
+          {
+            "type": "field",
+            "fieldName": "park_surfa"
+          },
+          {
+            "type": "field",
+            "fieldName": "feature_su"
+          },
+          {
+            "type": "field",
+            "fieldName": "borough"
+          },
+          {
+            "type": "field",
+            "fieldName": "ORIG_FID"
+          },
+          {
+            "type": "attachment",
+            "displayType": "auto"
+          }
+        ],
+        "orderByFields": []
+      },
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "alias": "BMX Permitted",
+            "name": "bmx_permit"
+          },
+          {
+            "alias": "Inline Skating Permitted",
+            "name": "inline_ska"
+          },
+          {
+            "alias": "Scooters Permitted",
+            "name": "scooter_pe"
+          },
+          {
+            "alias": "Skate Feature 1",
+            "name": "features_1"
+          },
+          {
+            "alias": "Skate Feature 2",
+            "name": "features_2"
+          },
+          {
+            "alias": "Skate Feature 3",
+            "name": "features_3"
+          },
+          {
+            "alias": "Park Surface",
+            "name": "park_surfa"
+          },
+          {
+            "alias": "Feature Surface",
+            "name": "feature_su"
+          },
+          {
+            "alias": "Borough",
+            "name": "borough"
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriPMS",
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "contentType": "image/png",
+              "imageData": "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAI90lEQVR4nO2dS7bbthJF62all5an4bl4SK+VIXkunoZbaSuNt+DwyqQEAvU5VXV20/aSCHIfVAGkKRFCCCE9+Yg+gKo8Ho+H5ud9fHzwWhnAk7qBtuSrMBzr8MTdAEX4dzAQ8/BEvSCL8O9gIK7hiTlQRfh3MBD/0f5EdJH+iu5haDv47uI/0zUIrQZN6efoFIYWA6X4a3QIQukBUnwdKgeh5MAovg0Vg1BqQBTfh0pBKDEQVPG/fP2m8jk/f3xX+RxtKgQh/QCi5deSfJXocGQPQdqDjxI/Wvh3RAUiaxDSHbS3+OjCv8M7ENmCkOpgveTPLv0VXmHIFII0B2otf1Xpr7AOQ5YQwB8kxbelexCgD85S/u7iP2MZBOQQwB6YlfwU/zVWQUANAdxBUXwMugQB6mAs5Kf4e1gEASkEMAeiLT/F10U7CCghgDgITfkpvi2aQUAIwR/RB0D5c6F5jqOf4xIJrgBaJ4Dix6BVDSIrQVgFoPz50Tr3kZUgJACUvw7ZQ+BeejQGSvEx0WiJvNsh1wpA+WujcW28K4FbACh/D7KFwCUAlL8XmUJg3m/tDoTi52Z3XWC9JjCtAJSf7F5D60oQfif4CspfB+RraRaAneQinzCyxs41tawCJgGg/OQMxBCoB4Dyk1egheBP7Q8k9Tnb2ck6ealuMXH2r83MlubsddzZHtXcGlVrgSh/bWaFnf13KK2QSgAof23uztaZQhB6H4Dy47PaqniEQIPtACD8tzbSEw33wipAdPLJe3af48lQBbYCsJpAyk+eWXVitwosB4Dy1ybihzYiQgD7MBwhHiwFgLM/scK7CrhVAMpPZvF05XYAuO1ZH63+33vSW3HTpQJw9id38XLmVgA4+xN07jpqXgE4+5NVPNyZDgBn/x5k7f+P3HHVtAJw9ie7WDs0FQDO/iQbs86aVQDO/vmIePxhBkuX+CgEUSfT5Pc2ACvtT6YTQHKw4tSMu6wApDUvA8DZvw8Ztj8tqgArAGmNagA4++cEdffnDG3HLt8Mx73/+mQSf4fH4/G4epkWX43YECvxM3YAai1QxsF34+eP7yVmfU3XWAGKU0F4S04DwP4/PxT/M1frgNOFwd0AsP3BIUr8CAfujvUsAGyBisAZfw0GIDEo0mfuAH4LAPt/fFDEz8bZOuC3noj9Py6I4kdf/911AFugBCCKLxIvvwYMACio0g8qyC/yFAD2//FQfFue1wEfz39558OynwwkUMXPcI131gFsgYKh+LEwAAGgSi/SR/wBA+AIxceDAXAAVfyu0h9hAAyh+Pj8CgC3QHVAlV6E4g+OW6Efxz+88yE8mZ+h+LGsboWyBdoEVfwO0mvAACxC8WvAANwAVXoRir+KewDOJEK/eF3F//n3P9ff+7+/zL7XE7dF8IxEaEFAFT9K+isQwrC6CHYJwN2Diw4CxV8jMgiwAViVyTsEqNKL2J8LDfkHUSGADICGVOYXv7H4IrryDyJCUPY+wBiYtgyo4ntWPgv5x+cirAtmMKsAqC9gpfj/x0r+I54hKFsBnvn547vJDlQUIW9Uc5B/fA96JUgXAJH5tojik3ekDMDgKgio4iNI7zX7H78PuQqkDsAAVfgBgvjkHP5SvCFfvn7jeQCHvxJpAKr43u1P9PfOYNoCffn6Db490QJRePKe5QowK3Z1MVBn+07sTLK/AnD1M5IaVBSE4ucl5M1wQ5bsLRGlr4X7NmjGdQGlr0vIfYAs1YDi1yd0GxS1j0Y9rl2i7sjyTvAbUCpCRenJa7YqgLawEQKO2Z7y52TXwU8BsNwKncVLxq7Se7cjaO1Pmh/Js2qLOkpProF/Fkhrpu4645/hNSujzf5nbP9OsIjfrJrt9SroWD6k5iH/Snfw3AL9VgEQ1gFX3JnFKf97rCRFnfnP3IZvgc54FQS2OvfQlhVV/itOZ3v+VsBnOrwjM+Ob4XZ+HvXXn539Q+R1gBdZ35G5S5Zxa/T/IhcBEOlbBTLOhFYgVz6N2V+EAfhEhXdkdkErAGqL4OjneHbR3hJE/n+w2dF0LeUukDaW78gk2FwGAPl+gCbWkjIE8bxyWbUCZGuDPN+RSXTQdowtEGnNywCstEFZqkDEOzLJHlp7/0dYAUhr3gagchUgebCY/UWaVgC+I5MMzALAKkC0sHRpKgBd7gmQOsw6a9oCsQqQXawdmg4AqwDJwh1XzRfBrAJkFQ93bgWAVYCgc9dRl21QtCrAd2Ti4+XM7QCwChBUVtx0uxGGVgUILp6uLAVgtQoghaD7OzJRWXVk1cmWj0IQMlgOAKsA3vdkx3v2F9msAAxB/OdXIUJ+kcAWqEMIKP8ckS5sB6DKtmj3d2RmRMO90EUwUhUQ0ZOW8s8T7YDa7L3yPtEB4lvlsrwjMzM78mt1HqrtS7UQDJDfkZkVBPlFlAMgUjcERA8U+UV4I4w0Rz0AOwmNXhARe5BmfxGjCsAQkDPQ5BcxbIEYAnIEUX4R4DUAQ1AH5GtpGoDd5CKfODLH7jW0ftLA5TGGna3RAbdIc6ExeXk8ZuPSAmkMhNUgD1nkF3FcAzAEPcgkv4jzIpghqE02+UWc1gDPaKwJRLguQEFrUop4tD5kG1RroKwG8WSWXyTwPgBDkJ/s8osEtUBHtNohEbZEXmhOOtH/ozD8TrDmCWA1sKeS/CIAFWCgWQlEWA200Z5cEOQXAQqAiH4IRBiEXSyqKor8ImABELEJgQiDcBerdhJJfhHAAAwYhBi6iD+APKiBVQhEGIRnLDcQUOUXAQ+AiG0IRBgE650zZPlFEgRgwCDo0l38QYqDHFiHYFA1DF73SbLIL5IsACJ+IRhkD4P3zcFM8oskDMDAOwgD9EBE3Q3PJv4g5UEfiQrCIDoQ0Y9/ZBV/kPrgB9EhuEIrHNGSX5FdfpEiARigBqEaFcQflBnIEQbBhkriD8oN6AiDoENF8QdlB3aEQVijsviD8gM8wiDM0UH8QZuBPsMwfKaT9EdaDvpI9yB0FX/QevDPdAlDd+mP8ES8oEogKPw1PDE3yBIICj8PT9QGKIGg8OvwxBmhHQ5KTgghhGjyLzxofg/UALNHAAAAAElFTkSuQmCC",
+              "height": 20,
+              "width": 20.003
+            }
+          }
+        }
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "World_Hillshade_3805",
+        "opacity": 1,
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "195012aeb31-layer-2",
+        "opacity": 1,
+        "title": "World Topographic Map",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/27e89eb03c1e4341a1d75e597f0291e6/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGISMapViewer",
+  "authoringAppVersion": "2026.3",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100,
+          "falseM": -100000,
+          "falseX": -20037700,
+          "falseY": -30241100,
+          "falseZ": -100000,
+          "mTolerance": 0.001,
+          "mUnits": 10000,
+          "xyTolerance": 0.001,
+          "xyUnits": 10000,
+          "zTolerance": 0.001,
+          "zUnits": 10000
+        },
+        "xmin": -8268039.821654763,
+        "ymin": 4945399.97173398,
+        "xmax": -8193055.096907105,
+        "ymax": 4999746.6988446675
+      }
+    }
+  },
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100,
+    "falseM": -100000,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "falseZ": -100000,
+    "mTolerance": 0.001,
+    "mUnits": 10000,
+    "xyTolerance": 0.001,
+    "xyUnits": 10000,
+    "zTolerance": 0.001,
+    "zUnits": 10000
+  },
+  "timeZone": "system",
+  "version": "2.38"
+}

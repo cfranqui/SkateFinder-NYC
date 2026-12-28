@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+Thumbs.db
+*.aprx
+*.gdb/
+*.lock
+*.ppkx
+*.sd
+*.sddraft

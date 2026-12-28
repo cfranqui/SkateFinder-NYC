@@ -1,0 +1,1193 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9021243647476,
+          40.8150446357014
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "system": "X179-SKATEPARK-01",
+        "gispropnum": "X179",
+        "name": "Al Quiñones Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "X",
+        "ORIG_FID": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9042783822415,
+          40.678572552981
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "system": "B219-SKATEPARK-01",
+        "gispropnum": "B219",
+        "name": "Callahan-Kelly Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "B",
+        "ORIG_FID": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8757288373159,
+          40.6544656445739
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "system": "B548-SKATEPARK-01",
+        "gispropnum": "B548",
+        "name": "Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "B",
+        "ORIG_FID": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9248641966253,
+          40.7319193825735
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "system": "Q510-SKATEPARK-01",
+        "gispropnum": "Q510",
+        "name": "Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "Q",
+        "ORIG_FID": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9139867759689,
+          40.8448173188642
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "system": "X148C7-SKATEPARK-01",
+        "gispropnum": "X148C7",
+        "name": "Jerome Playground South",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "X",
+        "ORIG_FID": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9181289112203,
+          40.8034932190369
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "system": "X138-SKATEPARK-01",
+        "gispropnum": "X138",
+        "name": "Playground One Thirty Four CXXXIV",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "X",
+        "ORIG_FID": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9243757631309,
+          40.8311635543546
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "system": "X034-SKATEPARK-01",
+        "gispropnum": "X034",
+        "name": "Rev. T Wendell Foster Skate Park",
+        "bmx_permit": "Yes",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Half-Pipe",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Wood",
+        "borough": "X",
+        "ORIG_FID": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8987561320898,
+          40.8876480592106
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "system": "X092-SKATEPARK-01",
+        "gispropnum": "X092",
+        "name": "Van Cortlandt Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "X",
+        "ORIG_FID": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9116470961366,
+          40.6646811722983
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "system": "B008-SKATEPARK-01",
+        "gispropnum": "B008",
+        "name": "Betsy Head Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "B",
+        "ORIG_FID": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9055341325941,
+          40.6831635101879
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "system": "B131-SKATEPARK-01",
+        "gispropnum": "B131",
+        "name": "Rudd Playground State Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "",
+        "borough": "B",
+        "ORIG_FID": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9972467448414,
+          40.6763686087244
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "system": "B118A-SKATEPARK-01",
+        "gispropnum": "B118A",
+        "name": "St. Mary's Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Half-Pipe",
+        "features_2": "Ledge",
+        "features_3": "Funbox",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8133429425228,
+          40.5840990490319
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "system": "Q163-SKATEPARK-02",
+        "gispropnum": "Q163",
+        "name": "Rockaway Beach State Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Half-Pipe",
+        "features_2": "Quarter Pipe",
+        "features_3": "Funbox",
+        "park_surfa": "Concrete",
+        "feature_su": "Metal",
+        "borough": "Q",
+        "ORIG_FID": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8765837733225,
+          40.8774286149387
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "system": "X104-01-SKATEPARK-01",
+        "gispropnum": "X104",
+        "name": "Williamsbridge Oval Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Quarter Pipe",
+        "features_2": "Bowl/Pool",
+        "features_3": "Ledge",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "X",
+        "ORIG_FID": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9336370903794,
+          40.7932753557731
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "system": "M047-01-SKATEPARK-01",
+        "gispropnum": "M047",
+        "name": "Thomas Jefferson Skate Park",
+        "bmx_permit": "Yes",
+        "inline_ska": "Yes",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "M",
+        "ORIG_FID": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8745446190389,
+          40.6791076370079
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "system": "B141-SKATEPARK-01",
+        "gispropnum": "B141",
+        "name": "City Line Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Bank Ramp",
+        "features_2": "Ledge",
+        "features_3": "Handrail",
+        "park_surfa": "",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9431645423097,
+          40.6745306795473
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "system": "B012-SKATEPARK-01",
+        "gispropnum": "B012",
+        "name": "Brower Park Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7678685946599,
+          40.6000598407891
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "system": "Q007-SKATEPARK-01",
+        "gispropnum": "Q007",
+        "name": "Bayswater Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Handrail",
+        "features_3": "Ledge",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9367281375934,
+          40.7237098025654
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "system": "B096-SKATEPARK-01",
+        "gispropnum": "B096",
+        "name": "Sgt. William Dougherty Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9365162878963,
+          40.7155367467236
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "system": "B025-SKATEPARK-01",
+        "gispropnum": "B025",
+        "name": "Cooper Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9823124860324,
+          40.6977451340308
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "system": "B243-SKATEPARK-01",
+        "gispropnum": "B243",
+        "name": "Golconda Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.944881960534,
+          40.7091931682302
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "system": "B127-SKATEPARK-01",
+        "gispropnum": "B127",
+        "name": "Martinez Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Ledge",
+        "features_2": "Ledge",
+        "features_3": "Ledge",
+        "park_surfa": "Asphalt",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1360368067532,
+          40.6407212823614
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "system": "R008-SKATEPARK-01",
+        "gispropnum": "R008",
+        "name": "Faber Park Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "R",
+        "ORIG_FID": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.870626945577,
+          40.7649088336758
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "system": "Q373-SKATEPARK-01",
+        "gispropnum": "Q373",
+        "name": "East Elmhurst Playground",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Bank Ramp",
+        "features_2": "Ledge",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9300978894061,
+          40.8463798117789
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "system": "M037-ZN07-SKATEPARK-01",
+        "gispropnum": "M037",
+        "name": "Highbridge Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Bank Ramp",
+        "features_2": "Ledge",
+        "features_3": "Handrail",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "M",
+        "ORIG_FID": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9857743749874,
+          40.6725467346441
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "system": "B111A-SKATEPARK-01",
+        "gispropnum": "B111A",
+        "name": "Washington Park Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Ledge",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7463003536784,
+          40.5952053363573
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26,
+        "system": "Q162J-SKATEPARK-01",
+        "gispropnum": "Q162J",
+        "name": "Far Rockaway Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Ledge",
+        "features_2": "Funbox",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.73649478011,
+          40.6702549850796
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "system": "Q108-SKATEPARK-01",
+        "gispropnum": "Q108",
+        "name": "Laurelton Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 27
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9962960139499,
+          40.5716419638056
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "system": "B268-SKATEPARK-01",
+        "gispropnum": "B268",
+        "name": "Nautilus Playground Skate Park",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "",
+        "features_2": "",
+        "features_3": "",
+        "park_surfa": "",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 28
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8533119313005,
+          40.6862710770486
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "system": "Q128-SKATEPARK-01",
+        "gispropnum": "Q128",
+        "name": "London Planetree Playground",
+        "bmx_permit": "Yes",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Funbox",
+        "features_2": "Quarter Pipe",
+        "features_3": "Handrail",
+        "park_surfa": "Concrete",
+        "feature_su": "Metal",
+        "borough": "Q",
+        "ORIG_FID": 29
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8657692341628,
+          40.6747185227417
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "system": "B380-SKATEPARK-01",
+        "gispropnum": "B380",
+        "name": "Robert Venable Skatepark",
+        "bmx_permit": "Yes",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Quarter Pipe",
+        "features_2": "Ledge",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Metal",
+        "borough": "B",
+        "ORIG_FID": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0840575555117,
+          40.5745236137738
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31,
+        "system": "R046-07-SKATEPARK-01",
+        "gispropnum": "R046",
+        "name": "Ben Soto Skatepark",
+        "bmx_permit": "Yes",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Funbox",
+        "features_2": "Quarter Pipe",
+        "features_3": "Bowl/Pool",
+        "park_surfa": "Concrete",
+        "feature_su": "Metal",
+        "borough": "R",
+        "ORIG_FID": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9006021560646,
+          40.6256907160538
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "system": "B018-ZN02-SKATEPARK-01",
+        "gispropnum": "B018",
+        "name": "Canarsie Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Ledge",
+        "features_2": "Handrail",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9705903924326,
+          40.8050334159594
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "system": "M071-21-SKATEPARK-01",
+        "gispropnum": "M071",
+        "name": "Riverside Park Skatepark",
+        "bmx_permit": "No",
+        "inline_ska": "Yes",
+        "scooter_pe": "",
+        "features_1": "Half-Pipe",
+        "features_2": "Quarter Pipe",
+        "features_3": "Funbox",
+        "park_surfa": "Asphalt",
+        "feature_su": "Metal",
+        "borough": "M",
+        "ORIG_FID": 33
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.992865130921,
+          40.711406875527
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34,
+        "system": "M019-SKATEPARK-01",
+        "gispropnum": "M019",
+        "name": "Coleman Skatepark",
+        "bmx_permit": "No",
+        "inline_ska": "Yes",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Bank Ramp",
+        "features_3": "Ledge",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "M",
+        "ORIG_FID": 34
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8561085881408,
+          40.7015971695737
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "system": "Q015-05-SKATEPARK-01",
+        "gispropnum": "Q015",
+        "name": "Forest Park Skatepark",
+        "bmx_permit": "No",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Funbox",
+        "features_2": "Bank Ramp",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Wood",
+        "borough": "Q",
+        "ORIG_FID": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9252513529675,
+          40.7777540096399
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "system": "Q004-ZN01-SKATEPARK-01",
+        "gispropnum": "Q004",
+        "name": "Astoria Park Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Ledge",
+        "features_2": "Bank Ramp",
+        "features_3": "Ledge",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8433106256848,
+          40.7431393199237
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "system": "Q099-ZN06-SKATEPARK-01",
+        "gispropnum": "Q099",
+        "name": "Flushing Meadows Maloof Skate Plaza",
+        "bmx_permit": "No",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Handrail",
+        "features_2": "Ledge",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "Q",
+        "ORIG_FID": 37
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9852567351102,
+          40.680108221817
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "system": "B145-SKATEPARK-01",
+        "gispropnum": "B145",
+        "name": "Thomas Greene Skate Spot",
+        "bmx_permit": "No",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Ledge",
+        "features_2": "Ledge",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Asphalt",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 38
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9497411918025,
+          40.7193371503892
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "system": "B058-ZN01-SKATEPARK-01",
+        "gispropnum": "B058",
+        "name": "McCarren Park Skatepark",
+        "bmx_permit": "No",
+        "inline_ska": "No",
+        "scooter_pe": "No",
+        "features_1": "Handrail",
+        "features_2": "Ledge",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0306455547485,
+          40.6409796773702
+        ]
+      },
+      "properties": {
+        "OBJECTID": 40,
+        "system": "B066-SKATEPARK-01",
+        "gispropnum": "B066",
+        "name": "Owl's Head Millenium Skatepark",
+        "bmx_permit": "Yes",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Bowl/Pool",
+        "features_2": "Funbox",
+        "features_3": "Quarter Pipe",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "B",
+        "ORIG_FID": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9270500797973,
+          40.8253420961609
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41,
+        "system": "X348-SKATEPARK-01",
+        "gispropnum": "X348",
+        "name": "River Avenue Skatepark",
+        "bmx_permit": "Yes",
+        "inline_ska": "Yes",
+        "scooter_pe": "Yes",
+        "features_1": "Funbox",
+        "features_2": "Handrail",
+        "features_3": "Ledge",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "X",
+        "ORIG_FID": 41
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8290107747274,
+          40.826815101136
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42,
+        "system": "X183-SKATEPARK-01",
+        "gispropnum": "X183",
+        "name": "Bruckner Playground Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Quarter Pipe",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Concrete",
+        "borough": "X",
+        "ORIG_FID": 42
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8712613444355,
+          40.8670452917069
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "system": "X002-ZN03-SKATEPARK-01",
+        "gispropnum": "X002",
+        "name": "Bronx Park Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Quarter Pipe",
+        "features_2": "Funbox",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Metal",
+        "borough": "X",
+        "ORIG_FID": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9197983128418,
+          40.5888294101492
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "system": "B057-06-SKATEPARK-01",
+        "gispropnum": "B057",
+        "name": "Marine Park Skatepark",
+        "bmx_permit": "",
+        "inline_ska": "",
+        "scooter_pe": "",
+        "features_1": "Funbox",
+        "features_2": "Quarter Pipe",
+        "features_3": "Bank Ramp",
+        "park_surfa": "Concrete",
+        "feature_su": "Wood",
+        "borough": "B",
+        "ORIG_FID": 44
+      }
+    }
+  ]
+}

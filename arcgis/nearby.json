@@ -1,0 +1,82 @@
+{
+  "authoringApp": "InstantAppsHomePage",
+  "source": "9d3f21cfd9b14589968f7e5be91b52c8",
+  "values": {
+    "webmap": "397323707a6c445f8ffc04d0f0c3d535",
+    "type": "webmap",
+    "splashButtonText": "Enter",
+    "basemapTogglePosition": 1000,
+    "layerListPosition": 1000,
+    "measureDistancePosition": 1000,
+    "locateWidgetPosition": 1000,
+    "bookmarksPosition": 1000,
+    "fullScreenPosition": 1000,
+    "compassWidgetPosition": 1000,
+    "homePosition": 0,
+    "keyboardShortcutsPosition": 1000,
+    "mapZoomPosition": 1,
+    "legendPosition": 1000,
+    "languageSwitcherPosition": 1000,
+    "title": "SkateFinder NYC",
+    "searchConfiguration": {
+      "allPlaceholder": "Find address or place",
+      "sources": [
+        {
+          "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+          "singleLineFieldName": "SingleLine",
+          "name": "ArcGIS World Geocoding Service",
+          "placeholder": "Find address or place",
+          "maxResults": null,
+          "maxSuggestions": null,
+          "suggestionsEnabled": null,
+          "minSuggestCharacters": null,
+          "withinViewEnabled": false,
+          "countryCode": null,
+          "zoomScale": null,
+          "_uid": "ca1d139e786"
+        }
+      ],
+      "activeSourceIndex": 0
+    },
+    "lookupLayers": {
+      "layers": [
+        {
+          "id": "1a2bd7fff49-layer-2",
+          "fields": [],
+          "fieldOrder": []
+        }
+      ]
+    },
+    "searchUnits": "miles",
+    "enableBufferSearch": {
+      "branchValue": "search-radius",
+      "branchOptionsFieldNames": [
+        "sliderRange",
+        "precision",
+        "hideNearbyBufferOptions",
+        "enableBufferColor",
+        "enableSearchScale",
+        "startupLocation",
+        "hideMap"
+      ]
+    },
+    "applyLayerEffects": true,
+    "showDirections": true,
+    "directionsUnit": "imperial",
+    "sliderRange": {
+      "maximum": 25,
+      "minimum": 1,
+      "default": 5,
+      "precision": 1
+    },
+    "presetLayerEffects": {
+      "id": "lift-4",
+      "data": {
+        "includedEffect": "drop-shadow(2px, 2px, 3px, rgb(50,50,50))",
+        "excludedEffect": "grayscale(100%) opacity(50%)"
+      }
+    },
+    "datePublished": 1798477356924,
+    "fullAppSettings": false
+  }
+}

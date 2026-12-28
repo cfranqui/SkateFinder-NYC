@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkateFinder NYC · Christopher Franqui</title>
+<link rel="icon" href="SkateFinder.png">
+<link rel="stylesheet" href="site.css">
+<script defer src="finder.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><div><img src="SkateFinder.png" alt="" width="48" height="48">SkateFinder NYC</div><a href="https://mccgeography.maps.arcgis.com/apps/instant/nearby/index.html?appid=1fb86e19e7584616903a7db25f9df601" target="_blank" rel="noopener">Open ArcGIS map ↗</a></div></header>
+<main class="wrap">
+<section class="intro">
+<p class="label">NEW YORK CITY &nbsp; / &nbsp; 5 BOROUGHS</p>
+<h1>Where will you skate<span>?</span></h1>
+<p>Browse 44 skateparks, sort by distance from your location, or open the map above to search by address.</p>
+</section>
+<section class="tools" aria-label="Find a skatepark">
+<label>Park or feature<input type="search" placeholder="Try Forest Park or half-pipe" id="search"></label>
+<label>Borough<select id="borough"><option value="">All boroughs</option></select></label>
+<button id="locate">Use my location</button>
+</section>
+<p id="note" role="status">Distance is calculated on your device. Points may differ from park entrances.</p>
+<div class="results"><h2 id="count" aria-live="polite">Loading parks…</h2><button id="reset" type="button">Clear filters</button></div>
+<div id="parks"></div>
+<noscript>Enable JavaScript for the park list, or open the ArcGIS map above.</noscript>
+</main>
+<footer><div class="wrap">Created by Christopher Franqui · <a href="https://data.cityofnewyork.us/d/8knb-zsb6">NYC Parks via NYC Open Data</a> · December 2026</div></footer>
+</body>
+</html>
